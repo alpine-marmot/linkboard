@@ -63,7 +63,9 @@ Eine Kachel muss kein Link auf eine Webseite sein. Linkboard übergibt die Adres
 Gut zu wissen:
 
 - **Die App muss installiert sein**, sonst passiert nichts oder der Browser meldet einen Fehler. Chrome, Edge und Safari fragen bei den meisten fremden Programmen zuerst um Erlaubnis. Das lässt sich von der Seite aus nicht umgehen.
-- **Lokale Dateien** (`file://`) öffnen sich nur zuverlässig, wenn du Linkboard als lokale Datei nutzt. Von einer Webseite (zum Beispiel GitHub Pages) aus blockieren Browser solche Links meistens.
+- **Lokale Dateien** (`file://`) öffnen sich nur, wenn du Linkboard selbst als lokale Datei nutzt. Von einer Webseite (zum Beispiel GitHub Pages) aus blockieren Browser solche Links aus Sicherheitsgründen immer, und Linkboard kann das nicht umgehen. Gibst du einen `file://`-Link ein, während Linkboard über das Internet läuft, zeigt der Dialog einen Hinweis dazu.
+
+  ![Hinweis im Link-Dialog](screenshots/file-hint.png)
 - **Nicht erlaubt** sind `javascript:`, `data:`, `vbscript:` und `blob:` (aus Sicherheitsgründen). Interne Browserseiten wie `chrome://` oder `about:` können Browser von einer Webseite aus nicht öffnen.
 - **Link-Check, Favicon und "Alle öffnen"** gibt es nur bei Web-Links (`http`, `https`). Andere Kacheln haben keinen Punkt und kein Webseiten-Symbol.
 - Adressen mit Passwort oder Token (zum Beispiel `https://benutzer:geheim@…`) gehören nicht in eine Kachel, siehe *Daten und Datenschutz*.

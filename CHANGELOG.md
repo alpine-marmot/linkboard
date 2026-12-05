@@ -6,6 +6,17 @@ All notable changes to Linkboard are listed here. The format follows [Keep a Cha
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-05
+
+### Added
+- **Note in the link dialog:** if you enter a `file://` link while Linkboard is loaded from the internet (for example GitHub Pages), the dialog explains that browsers block such links and that they only work when Linkboard runs as a local file.
+
+### Changed
+- The footer now shows the version number ("Linkboard 1.4.1 by alpine-marmot").
+
+### Documentation
+- README: clearer explanation of local file links, new screenshot.
+
 ## [1.4.0] - 2026-11-27
 
 ### Added
@@ -84,7 +95,8 @@ First public release.
 - Export and import as a JSON file.
 - English and German README, MIT license.
 
-[Unreleased]: https://github.com/alpine-marmot/linkboard/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/alpine-marmot/linkboard/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/alpine-marmot/linkboard/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/alpine-marmot/linkboard/compare/v1.3.1...v1.4.0
 [1.3.1]: https://github.com/alpine-marmot/linkboard/compare/v1.3.0...v1.3.1
 [1.3.0]: https://github.com/alpine-marmot/linkboard/compare/v1.2.0...v1.3.0

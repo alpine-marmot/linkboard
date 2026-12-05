@@ -63,7 +63,9 @@ A tile does not have to point to a web page. Linkboard hands the address to the 
 Good to know:
 
 - **The app must be installed**, otherwise nothing happens or the browser shows an error. Chrome, Edge and Safari ask for permission first for most external programs. A page cannot get around that.
-- **Local files** (`file://`) only open reliably if you use Linkboard as a local file. From a web page (for example GitHub Pages), browsers mostly block such links.
+- **Local files** (`file://`) only open if you use Linkboard itself as a local file. From a web page (for example GitHub Pages), browsers always block such links for security reasons, and Linkboard cannot work around that. If you enter a `file://` link while Linkboard runs from the internet, the dialog shows a note about it.
+
+  ![Note in the link dialog](screenshots/file-hint.png)
 - **Not allowed** are `javascript:`, `data:`, `vbscript:` and `blob:` (for security reasons). Internal browser pages such as `chrome://` or `about:` cannot be opened from a web page.
 - **Link check, favicon and "Open all"** exist only for web links (`http`, `https`). Other tiles have no dot and no website icon.
 - Addresses containing a password or token (for example `https://user:secret@…`) do not belong in a tile, see *Data and privacy*.
